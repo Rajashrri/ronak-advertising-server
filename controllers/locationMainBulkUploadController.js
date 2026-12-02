@@ -36,7 +36,8 @@ const ALLOWED_MEDIA_TYPES = [
   "Kiosk",
   "Billboard",
   "LED",
-  "N-lit"
+  "N-lit",
+   "Station Hoarding"
 ];
 
 // ==========================================
